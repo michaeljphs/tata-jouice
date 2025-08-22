@@ -1,0 +1,32 @@
+:root {
+  --brand: #0d6efd;
+  --bg: #ffffff;
+  --text: #212529;
+}
+* { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+.font-serif { font-family: 'Playfair Display', Georgia, serif; }
+body.bg-body { background: var(--bg); color: var(--text); }
+
+.hero-light {
+  background: radial-gradient(80% 60% at 20% 20%, #f7fbff 0%, #ffffff 60%);
+  min-height: 70vh;
+}
+.hero-img { width: 100%; height: auto; object-fit: cover; }
+
+.card-glass {
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(0,0,0,0.06);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.card img { object-fit: cover; height: 220px; }
+
+.btn-primary {
+  background: linear-gradient(90deg, #0d6efd 0%, #4dabf7 100%);
+  border: none;
+}
+.btn-primary:hover { filter: brightness(0.95); }
+
+footer a { color: inherit; }
