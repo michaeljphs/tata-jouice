@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tata Jouice - Accueil</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/styles.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  </head>
+  <body class="bg-body">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Tata <span class="text-primary">Jouice</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="order.html">Commander</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="order.html" class="btn btn-outline-primary position-relative">
+        <i class="bi bi-bag"></i> Panier
+        <span id="cart-count-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+    <header class="hero-light d-flex align-items-center">
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold font-serif">Des jus frais & plats <span class="text-primary">saveurs de Kin</span>.</h1>
+            <p class="lead mt-3 text-secondary">Bienvenue chez Tata Jouice — restaurant & bar à jus. Commande en ligne, retrait ou livraison.</p>
+            <div class="mt-4 d-flex gap-3">
+              <a href="menu.html" class="btn btn-primary btn-lg">Voir le menu</a>
+              <a href="order.html" class="btn btn-outline-primary btn-lg">Commander</a>
+            </div>
+            <div class="d-flex gap-4 mt-4 text-secondary">
+              <div><i class="bi bi-truck"></i> Livraison rapide</div>
+              <div><i class="bi bi-emoji-smile"></i> Frais & local</div>
+              <div><i class="bi bi-credit-card"></i> Paiement à la livraison</div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img class="hero-img rounded-4 shadow-sm" src="https://picsum.photos/seed/juice-hero/1200/800" alt="Jus frais">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="fw-bold mb-4 font-serif">Catégories populaires</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card card-glass h-100">
+              <img src="https://picsum.photos/seed/juices/1200/800" class="card-img-top" alt="Jus">
+              <div class="card-body">
+                <h5 class="card-title">Jus Naturels</h5>
+                <p class="card-text text-secondary">Pressés à froid, 100% fruits.</p>
+                <a href="menu.html#jus" class="btn btn-outline-primary">Explorer</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card card-glass h-100">
+              <img src="https://picsum.photos/seed/meals/1200/800" class="card-img-top" alt="Plats">
+              <div class="card-body">
+                <h5 class="card-title">Plats chauds</h5>
+                <p class="card-text text-secondary">Recettes maison, ingrédients locaux.</p>
+                <a href="menu.html#plats" class="btn btn-outline-primary">Explorer</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card card-glass h-100">
+              <img src="https://picsum.photos/seed/desserts/1200/800" class="card-img-top" alt="Desserts">
+              <div class="card-body">
+                <h5 class="card-title">Desserts</h5>
+                <p class="card-text text-secondary">Douceurs faites maison.</p>
+                <a href="menu.html#desserts" class="btn btn-outline-primary">Explorer</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light-subtle">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <h2 class="fw-bold font-serif">Livraison & retrait facile</h2>
+            <p class="text-secondary m-0">Commandez en ligne, récupérez en 15 minutes ou faites-vous livrer.</p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="order.html" class="btn btn-primary btn-lg">Passer commande</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white border-top mt-5 py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <p class="m-0 text-muted">&copy; <span id="year"></span> Tata Jouice — Photos via Picsum.</p>
+    <div class="small text-muted">Kinshasa, RDC • 08h–22h • <a class="text-decoration-none" href="tel:+243000000000">+243 00 000 0000</a></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+
+  </body>
+</html>
